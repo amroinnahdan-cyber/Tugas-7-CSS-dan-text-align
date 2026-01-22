@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.Judul1{
+    color: chartreuse;
+    background-color: brown;
+}
+.Judul2, .isi1{
+    color: blue;
+    background-color: rgba(200, 177, 135, 0.334);
+    text-align: center;
+}
+.Judul3 {
+    color: black;
+    background-color: rgba(19, 136, 130, 0.662);
+}
+.isi3 {
+    color: black;
+    background-color: rgba(78, 216, 103, 0.568);
+    text-align: end;
+}
